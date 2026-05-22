@@ -1,0 +1,23 @@
+# Bỏ qua WordPress Core (File hệ thống)
+/wp-admin/
+/wp-includes/
+/wp-content/cache/
+/wp-content/uploads/
+/wp-content/plugins/
+/wp-content/languages/
+
+# Bỏ qua file cấu hình quan trọng (Chứa mật khẩu Database)
+wp-config.php
+
+# Bỏ qua các file rác, file tạm
+.htaccess
+*.log
+*.sql
+*.zip
+*.rar
+Thumbs.db
+.DS_Store
+
+# Nếu bạn muốn Git theo dõi file của riêng bạn, bạn có thể thêm:
+# !wp-content/themes/theme-cua-ban/
+# !wp-content/plugins/plugin-cua-ban/
